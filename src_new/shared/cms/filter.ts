@@ -1,0 +1,16 @@
+export const supportedComponents = new Set([
+    'CategoryTemplate1',
+    'SaleCampaignSlider',
+    'TrendingWorldWide',
+    'WFHTemplate1',
+    'RecomandedSection',
+    'HeroSection',
+    'DebutBrandSection',
+    'BrandTemplate1',
+    'BrandTemplate4',
+    'AwardTemplate1',
+    'UtilityTemplate1',
+    'HomepageBanner',
+    'CountryTemplate1',
+    'Reel',
+]);
